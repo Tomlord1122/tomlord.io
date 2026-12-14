@@ -67,7 +67,7 @@
 </script>
 
 <article
-	class="thread-card not-prose relative font-serif transition-all duration-200 hover:scale-[1.01] {collapsible
+	class="thread-card relative font-serif transition-all duration-200 hover:scale-[1.01] {collapsible
 		? 'cursor-pointer'
 		: ''}"
 >
@@ -79,7 +79,7 @@
 			data-sveltekit-preload-data="hover"
 		></a>
 	{/if}
-	<div class="pointer-events-none relative z-10 mb-2 flex items-baseline justify-between gap-3 text-sm text-gray-500">
+	<div class="not-prose pointer-events-none relative z-10 mb-2 flex items-baseline justify-between gap-3 text-sm text-gray-500">
 		<time datetime={thread.created_at} title={new Date(thread.created_at).toLocaleString()}>
 			{formatThreadTime(thread.created_at)}
 		</time>
